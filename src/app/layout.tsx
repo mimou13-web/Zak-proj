@@ -19,6 +19,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "iptvprimego",
   description: "Best IPTV Service Subscription - iptvprimego",
+  icons: {
+    icon: "/favicon-circle.png",
+  },
 };
 
 export default function RootLayout({
