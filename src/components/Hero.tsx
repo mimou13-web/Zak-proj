@@ -83,16 +83,6 @@ export default function Hero() {
 						<MessageCircle className="h-5 w-5" />
 					</div>
 				</div>
-				<div className="hidden md:block absolute right-6 top-1/3">
-					<div className="flex items-center gap-3 rounded-xl bg-white/10 ring-1 ring-white/15 px-4 py-2 text-sm text-white/90 shadow-sm">
-						<span className="inline-flex h-6 w-6 items-center justify-center rounded-md bg-gradient-to-tr from-emerald-500 to-cyan-500 text-black font-bold text-xs">
-							▶
-						</span>
-						<span>IP TV
-							<span className="ml-2 font-semibold">iptvprimego</span>
-						</span>
-					</div>
-				</div>
 
 				<div className="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
 					<div className="rounded-xl bg-white/5 ring-1 ring-white/10 p-5">
