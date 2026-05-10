@@ -1,0 +1,25 @@
+{
+  "name": "iptvprimego - Premium 4K Web Player",
+  "short_name": "iptvprimego",
+  "description": "Experience the best 4K Web Player access on all your devices",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#201047",
+  "theme_color": "#00E58F",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

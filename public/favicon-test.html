@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favicon Test - iptvprimego</title>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon-180x180.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#00E58F">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #201047, #2a1f66, #4b1f7a);
+            color: white;
+            min-height: 100vh;
+        }
+        .test-section {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .favicon-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+            gap: 10px;
+            margin: 20px 0;
+        }
+        .favicon-item {
+            text-align: center;
+            padding: 10px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 5px;
+        }
+        .favicon-item img {
+            max-width: 64px;
+            max-height: 64px;
+            border-radius: 5px;
+        }
+        .status {
+            padding: 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+        .success { background: rgba(0, 229, 143, 0.2); border: 1px solid #00E58F; }
+        .info { background: rgba(0, 123, 255, 0.2); border: 1px solid #007bff; }
+    </style>
+</head>
+<body>
+    <h1>🎯 Favicon Test Page</h1>
+    <p>Check your browser tab - you should see the iptvprimego favicon!</p>
+
+    <div class="test-section">
+        <h2>✅ What Should Work Now:</h2>
+        <div class="status success">
+            <strong>Browser Tab:</strong> High-quality favicon from your logo.png
+        </div>
+        <div class="status success">
+            <strong>Social Media:</strong> Rich previews with proper Open Graph images
+        </div>
+        <div class="status success">
+            <strong>Mobile:</strong> Web app manifest and theme colors
+        </div>
+        <div class="status info">
+            <strong>Google Search:</strong> Enhanced metadata for better search results
+        </div>
+    </div>
+
+    <div class="test-section">
+        <h2>🖼️ Generated Favicon Sizes:</h2>
+        <div class="favicon-grid">
+            <div class="favicon-item">
+                <img src="/favicon-16x16.png" alt="16x16">
+                <div>16×16</div>
+            </div>
+            <div class="favicon-item">
+                <img src="/favicon-32x32.png" alt="32x32">
+                <div>32×32</div>
+            </div>
+            <div class="favicon-item">
+                <img src="/favicon-48x48.png" alt="48x48">
+                <div>48×48</div>
+            </div>
+            <div class="favicon-item">
+                <img src="/favicon-64x64.png" alt="64x64">
+                <div>64×64</div>
+            </div>
+            <div class="favicon-item">
+                <img src="/favicon-128x128.png" alt="128x128">
+                <div>128×128</div>
+            </div>
+            <div class="favicon-item">
+                <img src="/favicon-circle.png" alt="Circle">
+                <div>Circle</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="test-section">
+        <h2>🔗 Test Links:</h2>
+        <ul>
+            <li><a href="https://www.facebook.com/sharer/sharer.php?u=http://localhost:3003" target="_blank">Test Facebook Share</a></li>
+            <li><a href="https://twitter.com/intent/tweet?url=http://localhost:3003&text=Check%20out%20iptvprimego!" target="_blank">Test Twitter Share</a></li>
+            <li><a href="https://opengraph.xyz/url/http%3A%2F%2Flocalhost%3A3003%2F" target="_blank">Test Open Graph Preview</a></li>
+        </ul>
+    </div>
+
+    <div class="test-section">
+        <h2>📱 Mobile Test:</h2>
+        <p>On mobile, try adding this to your home screen. It should use the web app manifest with proper icons and theme colors.</p>
+    </div>
+</body>
+</html>
