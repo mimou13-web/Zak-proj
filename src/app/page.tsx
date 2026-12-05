@@ -3,7 +3,6 @@ import ServicesSection from "@/sections/ServicesSection";
 import TestimonialsSection from "@/sections/TestimonialsSection";
 import FAQSection from "@/sections/FAQSection";
 import PricingPage from "./pricing/page";
-import BlogPage from "./blog/page";
 
 export default function Home() {
   return (
@@ -16,9 +15,6 @@ export default function Home() {
         <PricingPage />
       </section>
       <TestimonialsSection />
-      <section id="blog">
-        <BlogPage />
-      </section>
       <FAQSection />
 
       {/* CTA Section - Buy Subscription Now */}

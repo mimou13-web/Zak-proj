@@ -50,7 +50,7 @@ export default function Navbar() {
 					<NavLink href="/#pricing" label="Pricing" />
 					<NavLink href="/reseller" label="Reseller" />
 					<NavLink href="/#testimonials" label="Feedback" />
-					<NavLink href="/#blog" label="Blog" />
+					<NavLink href="/blog" label="Blog" />
 					<NavLink href="/#faq" label="FAQ" />
 				</nav>
 
@@ -80,7 +80,7 @@ export default function Navbar() {
 						<NavLink href="/#pricing" label="Pricing" onClick={closeMenu} />
 						<NavLink href="/reseller" label="Reseller" onClick={closeMenu} />
 						<NavLink href="/#testimonials" label="Feedback" onClick={closeMenu} />
-						<NavLink href="/#blog" label="Blog" onClick={closeMenu} />
+						<NavLink href="/blog" label="Blog" onClick={closeMenu} />
 						<NavLink href="/#faq" label="FAQ" onClick={closeMenu} />
 						<div className="pt-4">
 							<Link 

@@ -10,7 +10,7 @@ export default function TutorialArticle() {
   return (
     <div className="mx-auto max-w-3xl px-4 sm:px-6 py-16">
       <Link
-        href="/#blog"
+        href="/blog"
         className="inline-flex items-center gap-2 text-emerald-400 hover:text-emerald-300 mb-6"
       >
         <span className="inline-flex h-8 w-8 items-center justify-center rounded-md bg-emerald-400/20">

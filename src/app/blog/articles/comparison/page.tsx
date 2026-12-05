@@ -11,7 +11,7 @@ export default function ComparisonArticle() {
     <div className="mx-auto max-w-3xl px-4 sm:px-6 py-16">
       {/* Back link */}
       <Link
-        href="/#blog"
+        href="/blog"
         className="inline-flex items-center gap-2 text-[#00E58F] hover:text-[#0cd49a] mb-8"
       >
         <span className="inline-flex h-8 w-8 items-center justify-center rounded-md bg-[#00E58F]/20">

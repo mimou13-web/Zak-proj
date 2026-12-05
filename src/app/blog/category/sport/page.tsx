@@ -67,7 +67,7 @@ export default function SportPage() {
 			</div>
 
 			{/* Back to Blog */}
-			<Link href="/#blog" className="inline-flex items-center gap-2 text-[#00E58F] hover:text-[#0cd49a] mb-8 transition-colors">
+			<Link href="/blog" className="inline-flex items-center gap-2 text-[#00E58F] hover:text-[#0cd49a] mb-8 transition-colors">
 				<ArrowLeft className="h-4 w-4" />
 				Back to Blog
 			</Link>

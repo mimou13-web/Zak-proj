@@ -68,7 +68,7 @@ export default function ComparisonPage() {
 			</div>
 
 			{/* Enhanced Back to Blog */}
-			<Link href="/#blog" className="inline-flex items-center gap-3 text-[#00E58F] hover:text-[#0cd49a] mb-8 transition-colors group">
+			<Link href="/blog" className="inline-flex items-center gap-3 text-[#00E58F] hover:text-[#0cd49a] mb-8 transition-colors group">
 				<div className="h-8 w-8 rounded-lg bg-[#00E58F]/20 flex items-center justify-center group-hover:bg-[#00E58F]/30 transition-colors">
 					<ArrowLeft className="h-4 w-4" />
 				</div>
