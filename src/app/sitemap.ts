@@ -23,7 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/privacy-policy",
     "/terms-of-use",
     "/dmca",
-    "/refound",
+    "/refund",
   ];
   const articleRoutes = importedPosts.map((post) => `/blog/${post.slug}`);
 

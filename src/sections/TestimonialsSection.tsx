@@ -45,7 +45,7 @@ export default function TestimonialsSection() {
 		<section id="testimonials" className="mx-auto max-w-4xl px-4 sm:px-6 py-16">
 			<h1 className="text-3xl md:text-4xl font-bold text-white text-center"><span>Customer </span><span className="bg-clip-text text-transparent bg-gradient-to-r from-emerald-400 to-cyan-400">Reviews</span></h1>
 			<p className="mt-3 text-center text-white/70 max-w-2xl mx-auto">
-				Discover what our customers say about iptvprimego. Over 50,000 satisfied users trust us.
+				Browse feedback shared with iptvprimego. Individual experiences may vary.
 			</p>
 			<div className="mt-8 rounded-2xl p-6 flex flex-col items-center">
 				<div className="relative w-full max-w-md flex flex-col items-center">

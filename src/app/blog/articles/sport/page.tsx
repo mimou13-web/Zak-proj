@@ -4,6 +4,9 @@ export const metadata = {
   title: "Sport Streaming Guide | iptvprimego Blog",
   description:
     "Watch live sports including football, basketball, tennis, F1, and more in HD/4K. Learn how to stream live matches, use catch-up, and check program schedules with optimal performance.",
+  alternates: {
+    canonical: "https://iptvprimego.com/blog/articles/sport",
+  },
 };
 
 export default function SportArticle() {
@@ -78,12 +81,13 @@ export default function SportArticle() {
       </p>
 
       <h2 className="mt-14 text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-violet-400">
-        VPN & Access to International Sports
+        Check Broadcast Rights and Local Availability
       </h2>
       <p className="mt-4 text-white/80 leading-7">
-        Some channels may be geo-restricted. Using a high-speed <strong>VPN</strong>{" "}
-        can help you access international leagues and live sports broadcasts.
-        Choose servers near the broadcast location for the best performance.
+        Sports broadcast rights vary by league and location. Check the league or
+        broadcaster&apos;s official schedule and use a service authorized to carry
+        the event in your region. A VPN does not grant broadcast rights or replace
+        local terms and restrictions.
       </p>
 
       <h2 className="mt-14 text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-blue-400">

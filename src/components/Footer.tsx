@@ -96,7 +96,7 @@ export default function Footer() {
 								<Link href="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link>
 								<Link href="/terms-of-use" className="hover:text-white transition-colors">Terms of Use</Link>
 								<Link href="/dmca" className="hover:text-white transition-colors">DMCA</Link>
-								<Link href="/refound" className="hover:text-white transition-colors">Refund Policy</Link>
+								<Link href="/refund" className="hover:text-white transition-colors">Refund Policy</Link>
 							</div>
 
 							{/* Payment Methods */}

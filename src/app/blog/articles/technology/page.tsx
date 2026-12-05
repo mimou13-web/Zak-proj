@@ -1,11 +1,14 @@
 ﻿import Link from "next/link";
 
 export const metadata = {
-  title: "Streaming Technology Evolves Rapidly | 4K, AI & Cloud Streaming",
+  title: "Streaming Technology Explained: 4K, HDR, Codecs & Delivery",
   description:
-    "Explore how modern streaming technology is advancing with AI-driven recommendations, 4K/8K HDR playback, next-gen codecs, and cloud-based global CDN delivery.",
+    "Understand how resolution, HDR, video codecs, adaptive streaming, and content delivery affect picture quality and playback on your devices.",
   keywords:
     "streaming technology, AI streaming, 4K streaming, 8K streaming, HDR video, HEVC, AV1, cloud streaming, CDN delivery",
+  alternates: {
+    canonical: "https://iptvprimego.com/blog/articles/technology",
+  },
 };
 
 export default function IPTVArticle() {

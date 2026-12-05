@@ -1,6 +1,9 @@
 export const metadata = {
 	title: "Reseller Program | iptvprimego",
-	description: "Join our reseller program and start your own streaming business with our premium packages.",
+	description: "Compare reseller package prices, account allocations, and terms before deciding whether the program fits your business.",
+	alternates: {
+		canonical: "https://iptvprimego.com/reseller",
+	},
 };
 
 const resellerPackages = [
@@ -16,7 +19,6 @@ const resellerPackages = [
 			" Fully managed – no setup needed",
 			" 24/7 Live Chat support",
 			" Channels & VOD updates included",
-			" Fast & stable, 99.9% uptime"
 		],
 		checkColor: "text-blue-400",
 		buttonStyle: "secondary" as const
@@ -33,7 +35,6 @@ const resellerPackages = [
 			" Fully managed – no setup needed",
 			" 24/7 Live Chat support",
 			" Channels & VOD updates included",
-			" Fast & stable, 99.9% uptime"
 		],
 		checkColor: "text-green-400",
 		buttonStyle: "primary" as const
@@ -50,7 +51,6 @@ const resellerPackages = [
 			" Fully managed – no setup needed",
 			" 24/7 Live Chat support",
 			" Channels & VOD updates included",
-			" Fast & stable, 99.9% uptime"
 
 		],
 		checkColor: "text-purple-400",
@@ -88,31 +88,30 @@ export default function ResellerPage() {
 							</div>
 						</div>
 
-						{/* Right: Dashboard mock */}
+						{/* Right: Package overview */}
 						<div>
 							<div className="rounded-3xl bg-gray-900/80 border border-white/10 p-6 md:p-8 shadow-2xl">
 								<div className="rounded-2xl bg-emerald-600 text-white px-6 py-5 mb-6">
-									<p className="text-2xl md:text-3xl font-extrabold">iptvprimego Control Panel</p>
-									<p className="text-white/90">Reseller Dashboard</p>
+									<p className="text-2xl md:text-3xl font-extrabold">Annual Packages</p>
+									<p className="text-white/90">Compare the listed account allocations below</p>
 								</div>
-								<div className="grid grid-cols-2 gap-4">
-									<div className="bg-gray-800/80 rounded-xl p-5 text-center">
-										<p className="text-3xl font-extrabold text-emerald-400">1,247</p>
-										<p className="text-white/70">Active Users</p>
+								<div className="space-y-4">
+									<div className="bg-gray-800/80 rounded-xl p-5">
+										<p className="font-bold text-white">Starter</p>
+										<p className="mt-1 text-white/70">10 accounts + 4 bonus accounts · €450/year</p>
 									</div>
-									<div className="bg-gray-800/80 rounded-xl p-5 text-center">
-										<p className="text-3xl font-extrabold text-sky-400">$12,450</p>
-										<p className="text-white/70">Monthly Revenue</p>
+									<div className="bg-gray-800/80 rounded-xl p-5">
+										<p className="font-bold text-white">Growth</p>
+										<p className="mt-1 text-white/70">25 accounts + 8 bonus accounts · €900/year</p>
 									</div>
-									<div className="bg-gray-800/80 rounded-xl p-5 text-center">
-										<p className="text-3xl font-extrabold text-yellow-400">98.9%</p>
-										<p className="text-white/70">Uptime</p>
-									</div>
-									<div className="bg-gray-800/80 rounded-xl p-5 text-center">
-										<p className="text-3xl font-extrabold text-fuchsia-400">24/7</p>
-										<p className="text-white/70">Support</p>
+									<div className="bg-gray-800/80 rounded-xl p-5">
+										<p className="font-bold text-white">Pro</p>
+										<p className="mt-1 text-white/70">50 accounts + 15 bonus accounts · €1,600/year</p>
 									</div>
 								</div>
+								<p className="mt-5 text-sm text-white/70">
+									Before reselling, confirm distribution rights, regional availability, and all package terms in writing.
+								</p>
 							</div>
 						</div>
 					</div>
@@ -122,57 +121,37 @@ export default function ResellerPage() {
 				<div className="mb-16">
 					<div className="text-center mb-12">
 						<h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-							⭐ Why Choose iptvprimego ?
+							Before You Resell
 						</h2>
 						<p className="text-white/70 text-lg max-w-2xl mx-auto">
-							Discover what makes us the leading choice for streaming services worldwide
+							Verify these details with the provider before offering any streaming content to customers.
 						</p>
 					</div>
 
-					<div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-						{/* 25,000+ Live TV Channels */}
-						<div className="bg-white rounded-xl p-6 text-center hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
-							<div className="w-16 h-16 bg-red-500 rounded-full flex items-center justify-center mx-auto mb-4">
-								<svg className="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-									<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
-								</svg>
+					<div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+						{[
+							{
+								title: "Distribution rights",
+								description: "Ask for written confirmation that each channel and on-demand title may be distributed in your target market.",
+							},
+							{
+								title: "Regional availability",
+								description: "Check territory restrictions and which customers you are authorized to serve.",
+							},
+							{
+								title: "Package and renewal terms",
+								description: "Confirm account limits, bonus-account conditions, renewal dates, and any extra fees.",
+							},
+							{
+								title: "Support and refunds",
+								description: "Agree who handles activation issues, service outages, billing questions, and eligible refunds.",
+							},
+						].map((item) => (
+							<div key={item.title} className="rounded-xl border border-white/10 bg-white/5 p-6">
+								<h3 className="text-xl font-bold text-white">{item.title}</h3>
+								<p className="mt-2 text-white/70">{item.description}</p>
 							</div>
-							<h3 className="text-xl font-bold text-gray-900 mb-3">25,000+ Live TV Channels</h3>
-							<p className="text-gray-600 text-sm">Stream content from around the world to increase your customer base</p>
-						</div>
-
-						{/* 50,000+ Movies & Series */}
-						<div className="bg-white rounded-xl p-6 text-center hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
-							<div className="w-16 h-16 bg-red-500 rounded-full flex items-center justify-center mx-auto mb-4">
-								<svg className="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-									<path d="M16 6l2.29 2.29-4.88 4.88-4-4L2 16.59 3.41 18l6-6 4 4 6.3-6.29L22 12V6z" />
-								</svg>
-							</div>
-							<h3 className="text-xl font-bold text-gray-900 mb-3">50,000+ Movies & Series</h3>
-							<p className="text-gray-600 text-sm">Extensive on-demand library to satisfy every customer</p>
-						</div>
-
-						{/* Crystal Clear Streaming */}
-						<div className="bg-white rounded-xl p-6 text-center hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
-							<div className="w-16 h-16 bg-red-500 rounded-full flex items-center justify-center mx-auto mb-4">
-								<svg className="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-									<path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z" />
-								</svg>
-							</div>
-							<h3 className="text-xl font-bold text-gray-900 mb-3">Crystal Clear Streaming</h3>
-							<p className="text-gray-600 text-sm">Advanced anti-freeze technology ensures uninterrupted viewing experience</p>
-						</div>
-
-						{/* 99.9% Server Uptime */}
-						<div className="bg-white rounded-xl p-6 text-center hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
-							<div className="w-16 h-16 bg-red-500 rounded-full flex items-center justify-center mx-auto mb-4">
-								<svg className="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-									<path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm4.2 14.2L11 13V7h1.5v5.2l4.5 2.7-.8 1.3z" />
-								</svg>
-							</div>
-							<h3 className="text-xl font-bold text-gray-900 mb-3">99.9% Server Uptime</h3>
-							<p className="text-gray-600 text-sm">Premium infrastructure with maximum uptime for business continuity</p>
-						</div>
+						))}
 					</div>
 				</div>
 

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowLeft, Calendar, Clock } from "lucide-react";
+import { notFound } from "next/navigation";
 import importedPosts from "../../../data/live-blog-posts.json";
 import { authoredBlogOverrides } from "../../../data/authored-blog-overrides";
 
@@ -58,6 +59,8 @@ export function generateStaticParams() {
   return articles.map((article) => ({ slug: article.slug }));
 }
 
+export const dynamicParams = false;
+
 export async function generateMetadata({
   params,
 }: {
@@ -68,7 +71,7 @@ export async function generateMetadata({
   const override = authoredBlogOverrides[slug];
   const article = post ? { ...post, ...override } : undefined;
 
-  if (!article) return { title: "Blog Article | iptvprimego" };
+  if (!article) notFound();
 
   return {
     title: `${article.title} | iptvprimego`,
@@ -97,18 +100,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
   const override = authoredBlogOverrides[slug];
   const article = post ? { ...post, ...override } : undefined;
 
-  if (!article) {
-    return (
-      <div className="mx-auto max-w-4xl px-4 sm:px-6 py-16 text-white text-center">
-        <h1 className="text-3xl font-bold">Article Not Found</h1>
-        <p className="mt-4 text-white/70">The article you are looking for does not exist.</p>
-        <Link href="/blog" className="mt-6 inline-flex items-center gap-2 text-[#00E58F] hover:text-[#0cd49a]">
-          <ArrowLeft className="h-4 w-4" />
-          Back to Blog
-        </Link>
-      </div>
-    );
-  }
+  if (!article) notFound();
 
   const articleHtml = prepareArticleHtml(article.content);
   const toc = getTableOfContents(articleHtml);

@@ -3,7 +3,10 @@ import { ArrowLeft } from "lucide-react";
 
 export const metadata = {
   title: "Refund Policy for iptvprimego",
-  description: "Refund Policy for iptvprimego",
+  description: "Review refund eligibility, deadlines, and how to submit a refund request.",
+  alternates: {
+    canonical: "https://iptvprimego.com/refund",
+  },
 };
 
 export default function RefundPolicyPage() {
