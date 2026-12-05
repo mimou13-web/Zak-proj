@@ -1,14 +1,14 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import { ArrowLeft, TrendingUp, Clock, Calendar, User, ExternalLink, BarChart3 } from "lucide-react";
 
 export const metadata = {
-	title: "Comparison | PrimeGo Blog",
+	title: "Comparison | iptvprimego Blog",
 };
 
 const comparisonArticles = [
 	{
-		title: "PrimeGo vs Competitors: Why We Lead the Market",
-		excerpt: "Comprehensive analysis comparing PrimeGo with major streaming providers. Discover what sets us apart in terms of quality, reliability, and customer satisfaction.",
+		title: "iptvprimego vs Competitors: Why We Lead the Market",
+		excerpt: "Comprehensive analysis comparing iptvprimego with major streaming providers. Discover what sets us apart in terms of quality, reliability, and customer satisfaction.",
 		date: "22 Jan 2024",
 		readTime: "10 min read",
 		author: "Analytics Team",
@@ -198,3 +198,4 @@ export default function ComparisonPage() {
 		</div>
 	);
 }
+

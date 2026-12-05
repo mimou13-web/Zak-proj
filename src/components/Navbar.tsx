@@ -1,8 +1,9 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
+import { useState } from "react";
 import { usePathname } from "next/navigation";
-import { ButtonHTMLAttributes, useState } from "react";
 import { Menu, X } from "lucide-react";
 
 function NavLink({ href, label, onClick }: { href: string; label: string; onClick?: () => void }) {
@@ -23,25 +24,6 @@ function NavLink({ href, label, onClick }: { href: string; label: string; onClic
 	);
 }
 
-function GreenButton(
-	props: ButtonHTMLAttributes<HTMLButtonElement> & { asLink?: string }
-) {
-	const { asLink, className, children, ...rest } = props;
-	const classes = `inline-flex items-center justify-center rounded-md bg-green-600 px-4 py-2 text-sm font-medium text-white shadow-sm hover:bg-green-500 active:bg-green-600 transition-colors ${className ?? ""}`;
-	if (asLink) {
-		return (
-			<Link href={asLink} className={classes}>
-				{children}
-			</Link>
-		);
-	}
-	return (
-		<button className={classes} {...rest}>
-			{children}
-		</button>
-	);
-}
-
 export default function Navbar() {
 	const [isMenuOpen, setIsMenuOpen] = useState(false);
 
@@ -57,7 +39,7 @@ export default function Navbar() {
 		<header className="fixed top-0 inset-x-0 z-50 backdrop-blur supports-[backdrop-filter]:bg-black/40 bg-black/60 border-b border-white/10">
 			<div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
 				<Link href="/" className="flex items-center gap-3">
-					<img src="/logo.png" alt="StreamEase Logo" className="w-44" />
+					<Image src="/logo.png" alt="iptvprimego Logo" width={176} height={60} priority className="w-44 h-auto" />
 				
 				</Link>
 				

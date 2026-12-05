@@ -2,8 +2,8 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 
 export const metadata = {
-  title: "DMCA Disclaimer for PrimeGo",
-  description: "DMCA Disclaimer for PrimeGo",
+  title: "DMCA Disclaimer for iptvprimego",
+  description: "DMCA Disclaimer for iptvprimego",
 };
 
 export default function DMCAPage() {
@@ -26,7 +26,7 @@ export default function DMCAPage() {
             DMCA <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00E58F] to-[#00C2FF]">
               Disclaimer
             </span>{" "}
-            for PrimeGo
+            for iptvprimego
           </h1>
           <p className="text-white/60 text-sm">
             Last Updated: October 12, 2025
@@ -39,7 +39,7 @@ export default function DMCAPage() {
           {/* Intro */}
           <section className="bg-white/5 ring-1 ring-white/10 rounded-2xl p-8">
             <p>
-              At PrimeGo (www.iptvprimego.com), we fully respect and uphold the
+              At iptvprimego (www.iptvprimego.com), we fully respect and uphold the
               intellectual property rights of content owners and comply with the
               Digital Millennium Copyright Act (DMCA) and applicable international
               copyright laws.
@@ -57,7 +57,7 @@ export default function DMCAPage() {
             </h2>
 
             <p>
-              PrimeGo does not host, store, transmit, or rebroadcast any video,
+              iptvprimego does not host, store, transmit, or rebroadcast any video,
               audio, or multimedia content on its servers.
             </p>
 
@@ -121,7 +121,7 @@ export default function DMCAPage() {
             </p>
 
             <p className="mt-4">
-              As a reseller and marketing intermediary, PrimeGo:
+              As a reseller and marketing intermediary, iptvprimego:
             </p>
 
             <p className="mt-4">
@@ -201,7 +201,7 @@ export default function DMCAPage() {
             </ul>
 
             <p className="mt-4">
-              Upon receipt of a valid counter-notice, PrimeGo may restore the
+              Upon receipt of a valid counter-notice, iptvprimego may restore the
               removed material unless legal action is initiated by the complainant.
             </p>
           </section>
@@ -230,7 +230,7 @@ export default function DMCAPage() {
             </h2>
 
             <p>
-              PrimeGo is not liable for any damages or legal claims resulting from
+              iptvprimego is not liable for any damages or legal claims resulting from
               third-party services referenced on our platform.
             </p>
 

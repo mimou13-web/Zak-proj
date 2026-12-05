@@ -2,8 +2,8 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 
 export const metadata = {
-  title: "Privacy Policy – PrimeGo",
-  description: "Privacy Policy for PrimeGo",
+  title: "Privacy Policy – iptvprimego",
+  description: "Privacy Policy for iptvprimego",
 };
 
 export default function PrivacyPolicyPage() {
@@ -49,7 +49,7 @@ export default function PrivacyPolicyPage() {
           <section className="bg-white/5 ring-1 ring-white/10 rounded-2xl p-8">
             <h2 className="text-2xl font-bold text-white mb-4">1. Introduction</h2>
             <p>
-              Welcome to PrimeGo (“we”, “us”, or “our”). We value your privacy and
+              Welcome to iptvprimego (“we”, “us”, or “our”). We value your privacy and
               are committed to protecting your personal information. This Privacy
               Policy explains how we collect, use, and safeguard your information
               when you visit https://iptvprimego.com (the “Website”) and use our
@@ -242,7 +242,7 @@ export default function PrivacyPolicyPage() {
           <section className="bg-white/5 ring-1 ring-white/10 rounded-2xl p-8">
             <h2 className="text-2xl font-bold text-white mb-4">14. Contact Us</h2>
             <p className="font-semibold text-[#00E58F]">
-              PrimeGo
+              iptvprimego
             </p>
             <p className="mt-2 text-[#00C2FF]">Email: contact@iptvprimego.com</p>
             <p className="mt-2 text-[#00C2FF]">Website: https://iptvprimego.com</p>

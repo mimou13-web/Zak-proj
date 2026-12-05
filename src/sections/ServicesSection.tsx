@@ -23,7 +23,7 @@ export default function ServicesSection() {
 				<span>Our </span><span className="bg-clip-text text-transparent bg-gradient-to-r from-emerald-400 to-cyan-400">Services</span>
 			</h2>
 			<p className="mt-3 text-center text-white/70 max-w-2xl mx-auto">
-			Discover why PrimeGo is the top choice for your premium streaming experience.</p>
+			Discover why iptvprimego is the top choice for your premium streaming experience.</p>
 			<div className="mt-10 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
 				{services.map((s) => {
 					const Icon = s.icon;

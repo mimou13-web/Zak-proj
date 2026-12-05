@@ -1,14 +1,14 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import { ArrowLeft, Globe, Clock, Calendar, User, ExternalLink, Trophy } from "lucide-react";
 
 export const metadata = {
-	title: "Sport | PrimeGo Blog",
+	title: "Sport | iptvprimego Blog",
 };
 
 const sportArticles = [
 	{
 		title: "Complete Sports Streaming Guide: Never Miss a Game",
-		excerpt: "Master the art of sports streaming with PrimeGo. Learn how to access live sports, highlights, and exclusive content from around the world.",
+		excerpt: "Master the art of sports streaming with iptvprimego. Learn how to access live sports, highlights, and exclusive content from around the world.",
 		date: "23 Jan 2024",
 		readTime: "9 min read",
 		author: "Sports Expert",
@@ -196,6 +196,7 @@ export default function SportPage() {
 		</div>
 	);
 }
+
 
 
 

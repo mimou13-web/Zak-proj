@@ -1,6 +1,6 @@
 'use client';
 import Image from 'next/image';
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 
 interface SportsCircleProps {
   onLogoSelect?: (logo: SportsLogo | null) => void;
@@ -21,7 +21,7 @@ const sportsLogos: SportsLogo[] = [
     alt: 'Champions League',
     name: 'Champions League',
     description: 'The most prestigious European competition',
-    promotionalText: '🏆 Experience the magic of the Champions League with PrimeGo! Watch every goal, every dribble, and every moment of glory live and in high quality. Don\'t let buffering ruin your experience - switch to our reliable streams today! #ChampionsLeague #Streaming 🏆📺',
+    promotionalText: '🏆 Experience the magic of the Champions League with iptvprimego! Watch every goal, every dribble, and every moment of glory live and in high quality. Don\'t let buffering ruin your experience - switch to our reliable streams today! #ChampionsLeague #Streaming 🏆📺',
     emoji: '🏆'
   },
   {
@@ -29,7 +29,7 @@ const sportsLogos: SportsLogo[] = [
     alt: 'Premier League',
     name: 'Premier League',
     description: 'The most followed English championship',
-    promotionalText: '⚽ Experience the excitement of the Premier League with PrimeGo! Follow all the top clubs — Manchester United, Liverpool, Arsenal, Chelsea, and many more. Watch every match live, every goal, every moment in high quality! ⚽📺',
+    promotionalText: '⚽ Experience the excitement of the Premier League with iptvprimego! Follow all the top clubs — Manchester United, Liverpool, Arsenal, Chelsea, and many more. Watch every match live, every goal, every moment in high quality! ⚽📺',
     emoji: '⚽'
   },
   {
@@ -37,7 +37,7 @@ const sportsLogos: SportsLogo[] = [
     alt: 'La Liga',
     name: 'La Liga',
     description: 'The world-renowned Spanish championship',
-    promotionalText: 'Experience the passion of top–level Spanish football with PrimeGo! Watch iconic clubs like FC Barcelona, Real Madrid, and Atlético Madrid battle for glory in one of Europe’s most exciting leagues. Every match, every rivalry, every thrilling moment live and in great quality!',
+    promotionalText: 'Experience the passion of top–level Spanish football with iptvprimego! Watch iconic clubs like FC Barcelona, Real Madrid, and Atlético Madrid battle for glory in one of Europe’s most exciting leagues. Every match, every rivalry, every thrilling moment live and in great quality!',
     emoji: ''
   },
   {
@@ -45,7 +45,7 @@ const sportsLogos: SportsLogo[] = [
     alt: 'Serie A',
     name: 'Serie A',
     description: 'The traditional Italian championship',
-    promotionalText: 'Discover the excitement of top–level Italian football with PrimeGo! Follow legendary clubs like Juventus, AC Milan, Inter Milan, Napoli, and many others as they compete in one of Europe’s most prestigious leagues. Catch every match live — every goal, every tactical moment, every passion-filled showdown! 🇮🇹📺',
+    promotionalText: 'Discover the excitement of top–level Italian football with iptvprimego! Follow legendary clubs like Juventus, AC Milan, Inter Milan, Napoli, and many others as they compete in one of Europe’s most prestigious leagues. Catch every match live — every goal, every tactical moment, every passion-filled showdown! 🇮🇹📺',
     emoji: ''
   },
   {
@@ -53,7 +53,7 @@ const sportsLogos: SportsLogo[] = [
     alt: 'Bundesliga',
     name: 'Bundesliga',
     description: 'The dynamic German championship',
-    promotionalText: 'Experience the intensity of German football with PrimeGo! Watch top clubs like Bayern Munich, Borussia Dortmund, RB Leipzig and other Bundesliga powerhouses. Enjoy every match, every goal, and every thrilling victory live in high quality! 📺',
+    promotionalText: 'Experience the intensity of German football with iptvprimego! Watch top clubs like Bayern Munich, Borussia Dortmund, RB Leipzig and other Bundesliga powerhouses. Enjoy every match, every goal, and every thrilling victory live in high quality! 📺',
     emoji: ''
   },
   {
@@ -61,7 +61,7 @@ const sportsLogos: SportsLogo[] = [
     alt: 'Ligue 1',
     name: 'Ligue 1',
     description: 'The French football championship',
-    promotionalText: 'Experience the excitement of French football with PrimeGo! Watch top clubs like Paris Saint-Germain, Marseille, Lyon, Monaco, and all Ligue 1 teams. Enjoy every match, every goal, and every unforgettable moment live in high quality! 📺',
+    promotionalText: 'Experience the excitement of French football with iptvprimego! Watch top clubs like Paris Saint-Germain, Marseille, Lyon, Monaco, and all Ligue 1 teams. Enjoy every match, every goal, and every unforgettable moment live in high quality! 📺',
     emoji: '🇫🇷'
   },
   {
@@ -69,7 +69,7 @@ const sportsLogos: SportsLogo[] = [
     alt: 'NBA',
     name: 'NBA',
     description: 'The most prestigious basketball league',
-    promotionalText: 'Experience the thrill of the NBA with PrimeGo! Watch top stars like LeBron James, Stephen Curry, Kevin Durant and the biggest names in basketball. Enjoy every game, every dunk, and every unforgettable moment live in high quality! 🏀📺',
+    promotionalText: 'Experience the thrill of the NBA with iptvprimego! Watch top stars like LeBron James, Stephen Curry, Kevin Durant and the biggest names in basketball. Enjoy every game, every dunk, and every unforgettable moment live in high quality! 🏀📺',
     emoji: '🏀'
   },
   {
@@ -77,7 +77,7 @@ const sportsLogos: SportsLogo[] = [
     alt: 'Eredivisie',
     name: 'Eredivisie',
     description: 'The Dutch championship',
-    promotionalText: 'Follow top-level Dutch football with PrimeGo! Watch exciting matches featuring legendary clubs like Ajax Amsterdam, PSV Eindhoven, and Feyenoord Rotterdam, plus many others from the Netherlands’ premier football league. Enjoy every game, every talent, and every thrilling moment live in high quality! 🇳🇱📺',
+    promotionalText: 'Follow top-level Dutch football with iptvprimego! Watch exciting matches featuring legendary clubs like Ajax Amsterdam, PSV Eindhoven, and Feyenoord Rotterdam, plus many others from the Netherlands’ premier football league. Enjoy every game, every talent, and every thrilling moment live in high quality! 🇳🇱📺',
     emoji: ''
   },
   {
@@ -109,28 +109,41 @@ const sportsLogos: SportsLogo[] = [
 export default function SportsCircle({ onLogoSelect }: SportsCircleProps) {
   const [rotation, setRotation] = useState(0);
   const [isHovered, setIsHovered] = useState(false);
+  const [isVisible, setIsVisible] = useState(false);
+  const containerRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const element = containerRef.current;
+    if (!element) return;
+
+    const observer = new IntersectionObserver(([entry]) => setIsVisible(entry.isIntersecting), {
+      rootMargin: "200px",
+      threshold: 0.05,
+    });
+    observer.observe(element);
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (!isVisible || isHovered || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    const interval = setInterval(() => {
+      setRotation(prev => (prev + 0.6) % 360);
+    }, 80);
+
+    return () => clearInterval(interval);
+  }, [isVisible, isHovered]);
 
   const centerLogo = sportsLogos.find(l => l.name === 'Premier League') ?? sportsLogos[0];
   const surroundingLogos = sportsLogos.filter(l => l.name !== centerLogo.name);
   const ringLogos = surroundingLogos; // Tous les logos sur le grand anneau
-
-  // Animation de rotation automatique
-  useEffect(() => {
-    const interval = setInterval(() => {
-      if (!isHovered) {
-        setRotation(prev => (prev + 0.2) % 360);
-      }
-    }, 20);
-
-    return () => clearInterval(interval);
-  }, [isHovered]);
 
   const handleLogoClick = (logo: SportsLogo) => {
     onLogoSelect?.(logo);
   };
 
   return (
-    <div className="relative w-full max-w-2xl mx-auto">
+    <div className="relative w-full max-w-2xl mx-auto" ref={containerRef}>
       {/* Cercle violet de fond */}
       <div
         className="relative w-96 h-96 mx-auto"

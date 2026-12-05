@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Image from "next/image";
 
 const reviewImages = [
 	'/reviews/WhatsApp Image 2025-08-27 at 12.00.58_123a1af8.jpg',
@@ -71,10 +72,11 @@ export default function TestimonialsSection() {
 					</div>
 
 					<div className="w-full aspect-[4/5] flex items-center justify-center rounded-xl shadow-lg overflow-hidden">
-						<img
+						<Image
 							src={reviewImages[index]}
 							alt={`Customer review ${index + 1}`}
-							className="w-full h-full object-contain transition-opacity duration-500"
+							fill
+							className="object-contain transition-opacity duration-500"
 							loading="lazy"
 						/>
 					</div>

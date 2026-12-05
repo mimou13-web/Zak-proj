@@ -1,7 +1,7 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 
 export const metadata = {
-  title: "Streaming Security & Privacy Guide | Safe Online Viewing | PrimeGo Blog",
+  title: "Streaming Security & Privacy Guide | Safe Online Viewing | iptvprimego Blog",
   description:
     "Learn how to secure your streaming service: privacy tips, VPN usage, account protection, malware prevention, safe apps, legal content, and best practices for secure online streaming.",
 };
@@ -120,11 +120,11 @@ export default function SecurityArticle() {
       </p>
 
       <h2 className="mt-14 text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-blue-400">
-        Why PrimeGo Is a Secure Choice
+        Why iptvprimego Is a Secure Choice
       </h2>
 
       <p className="mt-4 text-white/80 leading-7">
-        <strong>PrimeGo</strong> focuses on <strong>security</strong>,
+        <strong>iptvprimego</strong> focuses on <strong>security</strong>,
         <strong> privacy</strong>, and <strong>service reliability</strong>. Our
         platform uses protected servers, controlled access, and professional
         support to help users enjoy online viewing with confidence.
@@ -138,3 +138,4 @@ export default function SecurityArticle() {
     </div>
   );
 }
+

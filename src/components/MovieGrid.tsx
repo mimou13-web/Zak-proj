@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import Image from 'next/image';
 
 export interface MovieItem {
@@ -9,42 +9,12 @@ export interface MovieItem {
   image: string;
 }
 
-interface Particle {
-  id: number;
-  left: string;
-  top: string;
-  delay: string;
-  duration: string;
-}
-
 type MovieGridProps = {
   items: MovieItem[];
 };
 
 export default function MovieGrid({ items }: MovieGridProps) {
   const [hoveredMovie, setHoveredMovie] = useState<number | null>(null);
-  const [particles, setParticles] = useState<Particle[]>([]);
-  const [isClient, setIsClient] = useState(false);
-
-  useEffect(() => {
-    setIsClient(true);
-    // Générer les particules uniquement côté client
-    const generateParticles = () => {
-      const newParticles: Particle[] = [];
-      for (let i = 0; i < 15; i++) {
-        newParticles.push({
-          id: i,
-          left: `${Math.random() * 100}%`,
-          top: `${Math.random() * 100}%`,
-          delay: `${Math.random() * 3}s`,
-          duration: `${3 + Math.random() * 4}s`
-        });
-      }
-      setParticles(newParticles);
-    };
-
-    generateParticles();
-  }, []);
 
   return (
     <div className="w-full">
@@ -68,34 +38,11 @@ export default function MovieGrid({ items }: MovieGridProps) {
               {/* Overlay sombre pour améliorer la lisibilité du texte */}
               <div className="absolute inset-0 bg-black/40" />
 
-              {/* Effet de particules blanches (neige) */}
-              {isClient && (
-                <div className="absolute inset-0 opacity-30">
-                  <div className="absolute top-0 left-0 w-full h-full">
-                    {particles.map((particle) => (
-                      <div
-                        key={particle.id}
-                        className="absolute w-1.5 h-1.5 bg-white rounded-full animate-pulse"
-                        style={{
-                          left: particle.left,
-                          top: particle.top,
-                          animationDelay: particle.delay,
-                          animationDuration: particle.duration
-                        }}
-                      />
-                    ))}
-                  </div>
-                </div>
-              )}
-
-
             </div>
-
-            {/* Contenu du film - Supprimé pour n'afficher que l'image */}
 
             {/* Overlay au survol - sans texte */}
             {hoveredMovie === movie.id && (
-              <div className="absolute inset-0 bg-black/20 backdrop-blur-[2px] transition-all duration-300 z-20" />
+              <div className="absolute inset-0 bg-black/20 transition-all duration-300 z-20" />
             )}
 
             {/* Bordure brillante au survol */}

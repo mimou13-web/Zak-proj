@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 
 export const metadata = {
   title: "Streaming Technology Evolves Rapidly | 4K, AI & Cloud Streaming",
@@ -104,3 +104,4 @@ export default function IPTVArticle() {
     </div>
   );
 }
+

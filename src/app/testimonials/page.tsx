@@ -22,7 +22,7 @@ export default function TestimonialsPage() {
 	return (
 		<div className="mx-auto max-w-4xl px-4 sm:px-6 py-16">
 			<h1 className="text-3xl md:text-4xl font-bold text-white text-center">Testimonials</h1>
-			<p className="mt-3 text-center text-white/70">What our customers say about PrimeGo</p>
+			<p className="mt-3 text-center text-white/70">What our customers say about iptvprimego</p>
 
 			<div className="mt-8 rounded-2xl bg-white/5 ring-1 ring-white/10 p-6">
 				<div className="flex items-center justify-between">

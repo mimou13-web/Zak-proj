@@ -1,7 +1,7 @@
 import { Tv, Smartphone, Globe, Shield, Zap, Headphones } from "lucide-react";
 
 export const metadata = {
-	title: "Our Services | PrimeGo",
+	title: "Our Services | iptvprimego",
 };
 
 type Service = {
@@ -12,7 +12,7 @@ type Service = {
 };
 
 const services: Service[] = [
-	{ title: "Premium TV Channels", desc: "Over 10,000 international channels in HD/4K quality, including sports, news, entertainment and more.", icon: Tv, accent: "from-emerald-400 to-emerald-600" },
+	{ title: "Premium TV Channels", desc: "Over 25,000 international channels in HD/4K quality, including sports, news, entertainment and more.", icon: Tv, accent: "from-emerald-400 to-emerald-600" },
 	{ title: "Multi-Device", desc: "Watch on Smart TV, Android, iOS, PC, Mac, and all your favorite devices simultaneously.", icon: Smartphone, accent: "from-cyan-400 to-sky-600" },
 	{ title: "Global Content", desc: "Access to channels and content from around the world, movies and series in all languages.", icon: Globe, accent: "from-fuchsia-400 to-purple-600" },
 	{ title: "Guaranteed Security", desc: "Built‑in protection, encrypted connections and anonymous account management.", icon: Shield, accent: "from-orange-400 to-rose-500" },
@@ -27,7 +27,7 @@ export default function ServicesPage() {
 				Our <span className="bg-clip-text text-transparent bg-gradient-to-r from-emerald-400 to-cyan-400">Services</span>
 			</h1>
 			<p className="mt-3 text-center text-white/70 max-w-2xl mx-auto">
-				Discover why PrimeGo is the number 1 choice for your streaming needs
+				Discover why iptvprimego is the number 1 choice for your streaming needs
 			</p>
 			<div className="mt-10 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
 				{services.map((s) => {

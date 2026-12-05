@@ -1,7 +1,7 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 
 export const metadata = {
-  title: "Sport Streaming Guide | PrimeGo Blog",
+  title: "Sport Streaming Guide | iptvprimego Blog",
   description:
     "Watch live sports including football, basketball, tennis, F1, and more in HD/4K. Learn how to stream live matches, use catch-up, and check program schedules with optimal performance.",
 };
@@ -87,10 +87,10 @@ export default function SportArticle() {
       </p>
 
       <h2 className="mt-14 text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-blue-400">
-        PrimeGo Support for Sports Fans
+        iptvprimego Support for Sports Fans
       </h2>
       <p className="mt-4 text-white/80 leading-7">
-        Our <strong>PrimeGo support team</strong> assists with live sports streaming,
+        Our <strong>iptvprimego support team</strong> assists with live sports streaming,
         EPG setup, catch-up configuration, and device compatibility. Enjoy smooth{" "}
         <strong>football</strong>, <strong>basketball</strong>,{" "}
         <strong>tennis</strong>, and <strong>Formula 1</strong> viewing without interruptions.
@@ -104,3 +104,4 @@ export default function SportArticle() {
     </div>
   );
 }
+

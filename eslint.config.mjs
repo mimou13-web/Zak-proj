@@ -18,6 +18,8 @@ const eslintConfig = [
       "out/**",
       "build/**",
       "next-env.d.ts",
+      "generate-favicons.js",
+      "make-circle-favicon.js",
     ],
   },
 ];

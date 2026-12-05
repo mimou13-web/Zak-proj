@@ -1,7 +1,7 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 
 export const metadata = {
-  title: "Streaming Comparison | Live TV vs Cable & Free Platforms – PrimeGo Blog",
+  title: "Streaming Comparison | Live TV vs Cable & Free Platforms – iptvprimego Blog",
   description:
     "In-depth comparison of live TV streaming vs cable TV and free platforms. Compare pricing, flexibility, content variety, 4K quality, stability, security, and support.",
 };
@@ -105,3 +105,4 @@ export default function ComparisonArticle() {
     </div>
   );
 }
+

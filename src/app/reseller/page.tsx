@@ -1,6 +1,3 @@
-import Link from "next/link";
-import { Star, Globe, CheckCircle2, LayoutDashboard, Settings, Shield } from "lucide-react";
-
 export const metadata = {
 	title: "Reseller Program | iptvprimego",
 	description: "Join our reseller program and start your own streaming business with our premium packages.",
@@ -84,7 +81,7 @@ export default function ResellerPage() {
 								<span className="block text-green-500">Reseller Program</span>
 							</h1>
 							<p className="mt-6 text-xl text-white/80 max-w-2xl">
-								PrimeGo is designed for easy selling with high‑quality streaming services. It&apos;s perfect for new and experienced resellers to start fast and grow.
+								iptvprimego is designed for easy selling with high‑quality streaming services. It&apos;s perfect for new and experienced resellers to start fast and grow.
 							</p>
 							<div className="mt-8">
 								<a href="#packages" className="inline-block px-6 py-3 bg-green-500 text-white font-semibold rounded-lg hover:bg-green-600 transition-colors">GET STARTED</a>
@@ -95,7 +92,7 @@ export default function ResellerPage() {
 						<div>
 							<div className="rounded-3xl bg-gray-900/80 border border-white/10 p-6 md:p-8 shadow-2xl">
 								<div className="rounded-2xl bg-emerald-600 text-white px-6 py-5 mb-6">
-									<p className="text-2xl md:text-3xl font-extrabold">PrimeGo Control Panel</p>
+									<p className="text-2xl md:text-3xl font-extrabold">iptvprimego Control Panel</p>
 									<p className="text-white/90">Reseller Dashboard</p>
 								</div>
 								<div className="grid grid-cols-2 gap-4">
@@ -125,7 +122,7 @@ export default function ResellerPage() {
 				<div className="mb-16">
 					<div className="text-center mb-12">
 						<h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-							⭐ Why Choose PrimeGo ?
+							⭐ Why Choose iptvprimego ?
 						</h2>
 						<p className="text-white/70 text-lg max-w-2xl mx-auto">
 							Discover what makes us the leading choice for streaming services worldwide
@@ -133,25 +130,25 @@ export default function ResellerPage() {
 					</div>
 
 					<div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-						{/* 30,000+ Live TV Channels */}
+						{/* 25,000+ Live TV Channels */}
 						<div className="bg-white rounded-xl p-6 text-center hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
 							<div className="w-16 h-16 bg-red-500 rounded-full flex items-center justify-center mx-auto mb-4">
 								<svg className="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
 									<path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
 								</svg>
 							</div>
-							<h3 className="text-xl font-bold text-gray-900 mb-3">30,000+ Live TV Channels</h3>
+							<h3 className="text-xl font-bold text-gray-900 mb-3">25,000+ Live TV Channels</h3>
 							<p className="text-gray-600 text-sm">Stream content from around the world to increase your customer base</p>
 						</div>
 
-						{/* 100,000+ Movies & TV Shows */}
+						{/* 50,000+ Movies & Series */}
 						<div className="bg-white rounded-xl p-6 text-center hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
 							<div className="w-16 h-16 bg-red-500 rounded-full flex items-center justify-center mx-auto mb-4">
 								<svg className="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
 									<path d="M16 6l2.29 2.29-4.88 4.88-4-4L2 16.59 3.41 18l6-6 4 4 6.3-6.29L22 12V6z" />
 								</svg>
 							</div>
-							<h3 className="text-xl font-bold text-gray-900 mb-3">100,000+ Movies & TV Shows</h3>
+							<h3 className="text-xl font-bold text-gray-900 mb-3">50,000+ Movies & Series</h3>
 							<p className="text-gray-600 text-sm">Extensive on-demand library to satisfy every customer</p>
 						</div>
 
@@ -232,7 +229,7 @@ export default function ResellerPage() {
 										{/* WhatsApp Button */}
 										<div className="flex justify-center items-center mt-6">
 											<a
-												href="https://wa.me/+447830742770"
+												href="https://wa.me/14178975406"
 												target="_blank"
 												rel="noopener noreferrer"
 												className="inline-flex items-center gap-2 px-4 py-3 rounded-lg bg-green-500 text-white hover:bg-green-600 transition-all duration-200 transform hover:scale-105"
@@ -260,13 +257,13 @@ export default function ResellerPage() {
 						</p>
 						<div className="flex items-center justify-center">
 							<a
-								href="https://wa.me/+447830742770?text=Hello! I want to start my reseller business."
+								href="https://wa.me/14178975406?text=Hello! I want to start my reseller business."
 								target="_blank"
 								rel="noopener noreferrer"
 								className="px-6 py-3 bg-green-500 text-white font-semibold rounded-lg hover:bg-green-600 transition-all duration-200 transform hover:scale-105 flex items-center gap-2"
 							>
 								<svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-									<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.5-.072-.143-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.19 0-.5.072-.76.36-.26.285-.995.98-.995 2.39 0 1.41 1.03 2.77 1.174 2.96.143.19 2.03 3.07 4.924 4.308.687.298 1.223.477 1.642.609.69.22 1.32.19 1.815.115.554-.082 1.687-.698 1.926-1.372.239-.674.239-1.252.166-1.372-.072-.12-.26-.19-.548-.333z" />
+									<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.095-.19.048-.357-.024-.5-.072-.143-.64-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.19 0-.5.072-.76.36-.26.285-.995.98-.995 2.39 0 1.41 1.03 2.77 1.174 2.96.143.19 2.03 3.07 4.924 4.308.687.298 1.223.477 1.642.609.69.22 1.32.19 1.815.115.554-.082 1.687-.698 1.926-1.372.239-.674.239-1.252.166-1.372-.072-.12-.26-.19-.548-.333z" />
 								</svg>
 								Get Started
 							</a>

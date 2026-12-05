@@ -1,7 +1,7 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 
 export const metadata = {
-  title: "Complete Streaming Setup Guide | PrimeGo Blog",
+  title: "Complete Streaming Setup Guide | iptvprimego Blog",
   description:
     "Step-by-step streaming tutorial covering installation on Smart TV, Android, iOS, and Fire Stick. Learn playlist setup, program guide configuration, performance optimization, and playback troubleshooting.",
 };
@@ -97,10 +97,10 @@ export default function TutorialArticle() {
       </p>
 
       <h2 className="mt-14 text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-violet-400">
-        Need Help? PrimeGo Support
+        Need Help? iptvprimego Support
       </h2>
       <p className="mt-4 text-white/80 leading-7">
-        Our <strong>PrimeGo support team</strong> is available to assist with
+        Our <strong>iptvprimego support team</strong> is available to assist with
         installation, setup, buffering issues, program guide configuration, and device
         compatibility. We provide clear, step-by-step guidance to ensure you get
         the best possible streaming experience.
@@ -114,3 +114,4 @@ export default function TutorialArticle() {
     </div>
   );
 }
+

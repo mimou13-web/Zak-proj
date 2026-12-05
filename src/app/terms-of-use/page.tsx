@@ -2,8 +2,8 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 
 export const metadata = {
-  title: "Terms of Use – PrimeGo",
-  description: "Terms of Use for PrimeGo",
+  title: "Terms of Use – iptvprimego",
+  description: "Terms of Use for iptvprimego",
 };
 
 export default function TermsPage() {
@@ -26,7 +26,7 @@ export default function TermsPage() {
             Terms of <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00E58F] to-[#00C2FF]">
               Use
             </span>{" "}
-            – PrimeGo
+            – iptvprimego
           </h1>
           <p className="text-white/60 text-sm">
             Last Updated: October 12, 2025
@@ -48,7 +48,7 @@ export default function TermsPage() {
           <section className="bg-white/5 ring-1 ring-white/10 rounded-2xl p-8">
             <h2 className="text-2xl font-bold text-white mb-4">1. Introduction</h2>
             <p>
-              Welcome to PrimeGo (“we”, “us”, or “our”). By accessing or using
+              Welcome to iptvprimego (“we”, “us”, or “our”). By accessing or using
               our website https://iptvprimego.com (the “Site”) and any related
               services (collectively, the “Services”), you agree to comply with and
               be bound by these Terms of Use.
@@ -115,7 +115,7 @@ export default function TermsPage() {
             </h2>
 
             <p>
-              PrimeGo operates as a reseller and digital information platform. We do
+              iptvprimego operates as a reseller and digital information platform. We do
               not host, broadcast, or store any media content.
             </p>
 
@@ -147,7 +147,7 @@ export default function TermsPage() {
 
             <p className="font-semibold text-white mb-2">Subscription Fees</p>
             <p>
-              By subscribing through PrimeGo, you agree to pay all
+              By subscribing through iptvprimego, you agree to pay all
               applicable fees associated with your selected plan.
             </p>
 
@@ -187,7 +187,7 @@ export default function TermsPage() {
             <p className="font-semibold text-white mb-2">Content Ownership</p>
             <p>
               All text, graphics, logos, and materials displayed on
-              iptvprimego.com are owned by PrimeGo or its licensors, unless
+              iptvprimego.com are owned by iptvprimego or its licensors, unless
               stated otherwise.
             </p>
 
@@ -254,7 +254,7 @@ export default function TermsPage() {
             </p>
 
             <p className="mt-4">
-              PrimeGo makes no warranties or representations, express or
+              iptvprimego makes no warranties or representations, express or
               implied.
             </p>
 
@@ -271,7 +271,7 @@ export default function TermsPage() {
             </h2>
 
             <p>
-              To the maximum extent permitted by law, PrimeGo shall not be
+              To the maximum extent permitted by law, iptvprimego shall not be
               liable for any damages or losses resulting from your use of our
               Services.
             </p>
@@ -284,7 +284,7 @@ export default function TermsPage() {
             </h2>
 
             <p>
-              You agree to indemnify and hold harmless PrimeGo from any
+              You agree to indemnify and hold harmless iptvprimego from any
               claims arising out of your use of our Services.
             </p>
           </section>
@@ -301,7 +301,7 @@ export default function TermsPage() {
               contacting us through our Site.
             </p>
 
-            <p className="font-semibold text-white mt-6 mb-2">By PrimeGo</p>
+            <p className="font-semibold text-white mt-6 mb-2">By iptvprimego</p>
             <p>
               We reserve the right to terminate or suspend your access to our
               Services at any time.

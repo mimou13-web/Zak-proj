@@ -2,8 +2,8 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 
 export const metadata = {
-  title: "Refund Policy for PrimeGo",
-  description: "Refund Policy for PrimeGo",
+  title: "Refund Policy for iptvprimego",
+  description: "Refund Policy for iptvprimego",
 };
 
 export default function RefundPolicyPage() {
@@ -27,7 +27,7 @@ export default function RefundPolicyPage() {
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00E58F] to-[#00C2FF]">
               Policy
             </span>{" "}
-            for PrimeGo
+            for iptvprimego
           </h1>
           <p className="text-white/60 text-sm">
             Last Updated: October 12, 2025
@@ -43,7 +43,7 @@ export default function RefundPolicyPage() {
               1. Introduction
             </h2>
             <p>
-              Welcome to PrimeGo. We strive to provide a reliable, high-quality
+              Welcome to iptvprimego. We strive to provide a reliable, high-quality
               digital streaming experience. While our services are designed to
               operate smoothly, we recognize that technical or operational issues
               may occasionally occur.
@@ -64,7 +64,7 @@ export default function RefundPolicyPage() {
               have been delivered, refunds are generally not granted.
             </p>
             <p className="mt-4">
-              PrimeGo is responsible solely for activating the purchased
+              iptvprimego is responsible solely for activating the purchased
               subscription for the agreed period. Upon activation, a confirmation
               (such as account access details or proof of activation) is provided
               via email.
@@ -163,7 +163,7 @@ export default function RefundPolicyPage() {
               7. Policy Modifications
             </h2>
             <p>
-              PrimeGo reserves the right to update or modify this Refund Policy at
+              iptvprimego reserves the right to update or modify this Refund Policy at
               any time. Any changes will be published on our website, and continued
               use of our services constitutes acceptance of the revised terms.
             </p>
@@ -175,7 +175,7 @@ export default function RefundPolicyPage() {
               8. Acceptance of Refund Policy
             </h2>
             <p>
-              By purchasing a service from PrimeGo, you acknowledge that you have
+              By purchasing a service from iptvprimego, you acknowledge that you have
               read, understood, and agreed to this Refund Policy.
             </p>
           </section>

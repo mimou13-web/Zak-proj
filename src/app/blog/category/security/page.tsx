@@ -1,8 +1,8 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import { ArrowLeft, Shield, Clock, Calendar, User, ExternalLink, Lock } from "lucide-react";
 
 export const metadata = {
-	title: "Security | PrimeGo Blog",
+	title: "Security | iptvprimego Blog",
 };
 
 const securityArticles = [
@@ -196,6 +196,7 @@ export default function SecurityPage() {
 		</div>
 	);
 }
+
 
 
 

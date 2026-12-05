@@ -9,10 +9,8 @@ interface PricingCardProps {
   period?: string;
   features: string[];
   checkColor?: string;
-  buttonStyle?: "primary" | "secondary";
   popular?: boolean;
   badge?: string;
-  buttonHref?: string;
 }
 
 export default function PricingCard({
@@ -22,13 +20,11 @@ export default function PricingCard({
   period = "",
   features,
   checkColor = "text-emerald-500",
-  buttonStyle = "primary",
   popular = false,
   badge,
-  buttonHref,
 }: PricingCardProps) {
   const waText = encodeURIComponent(`Hello! I'm interested in the ${title} plan.`);
-  const waHref = `https://wa.me/+447830742770?text=${waText}`;
+  const waHref = `https://wa.me/14178975406?text=${waText}`;
   return (
     <div className="relative bg-gray-800/50 border border-white/10 rounded-2xl p-8 hover:border-white/20 transition-all duration-300 group">
       {(popular || badge) && (

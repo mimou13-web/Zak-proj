@@ -53,16 +53,31 @@ export default function ContactSection() {
 		
 		setIsSubmitting(true);
 		
-		// Simulate form submission
-		setTimeout(() => {
-			setIsSubmitting(false);
+		try {
+			const response = await fetch("/api/contact", {
+				method: "POST",
+				headers: { "Content-Type": "application/json" },
+				body: JSON.stringify({ ...formData, website: "" }),
+			});
+			const result = await response.json();
+			
+			if (!response.ok) {
+				throw new Error(result.error || "Unable to send your message.");
+			}
+			
 			setSubmitSuccess(true);
 			setFormData({ name: "", email: "", message: "" });
 			setErrors({ name: "", email: "", message: "" });
-			
-			// Reset success message after 3 seconds
 			setTimeout(() => setSubmitSuccess(false), 3000);
-		}, 1000);
+		} catch (error) {
+			setErrors({
+				name: "",
+				email: "",
+				message: error instanceof Error ? error.message : "Unable to send your message.",
+			});
+		} finally {
+			setIsSubmitting(false);
+		}
 	};
 
 	const handleInputChange = (field: string, value: string) => {
@@ -191,7 +206,7 @@ export default function ContactSection() {
 							</div>
 							<div>
 								<p className="text-white font-medium">WhatsApp</p>
-								<p className="text-white/70 text-sm">+44 7830 742770</p>
+								<p className="text-white/70 text-sm">+1 (417) 897-5406</p>
 							</div>
 						</div>
 						

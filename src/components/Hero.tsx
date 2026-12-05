@@ -38,7 +38,7 @@ export default function Hero() {
 					transition={{ duration: 0.6, delay: 0.12 }}
 					className="mt-5 text-center text-base md:text-lg text-white/80 max-w-3xl mx-auto"
 				>
-					Welcome to the #1 Global Web Player! Watch over +25,000 sources, including sports, movies, news, and international content, all in HD and 4K. Our premium access works worldwide, on all devices: Smart TV, Firestick, iOS, Android, and more.
+					Welcome to the #1 Global Web Player! Watch over 25,000 live channels, including sports, movies, news, and international content, all in HD and 4K. Our premium access works worldwide, on all devices: Smart TV, Firestick, iOS, Android, and more.
 				</motion.p>
 				<motion.div
 					initial={{ opacity: 0, y: 20 }}
@@ -78,7 +78,7 @@ export default function Hero() {
 
 				<div className="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
 					<div className="rounded-xl bg-white/5 ring-1 ring-white/10 p-5">
-						<p className="text-2xl md:text-3xl font-extrabold text-[#00E58F]">+25000</p>
+						<p className="text-2xl md:text-3xl font-extrabold text-[#00E58F]">25,000+</p>
 						<p className="text-sm text-white/70">Live Sources</p>
 					</div>
 					<div className="rounded-xl bg-white/5 ring-1 ring-white/10 p-5">

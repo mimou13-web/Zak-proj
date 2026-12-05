@@ -1,4 +1,4 @@
-import Link from "next/link";
+﻿import Link from "next/link";
 import { Mail, MessageCircle, Globe } from "lucide-react";
 import Image from "next/image";
 
@@ -8,7 +8,7 @@ export default function Footer() {
 			{/* WhatsApp Fixed Button */}
 			<div className="fixed bottom-6 right-6 z-50">
 				<a
-					href="https://wa.me/+447830742770?text=Hello! I need help with streaming service."
+					href="https://wa.me/14178975406?text=Hello! I need help with streaming service."
 					target="_blank"
 					rel="noopener noreferrer"
 					className="inline-flex items-center gap-3 px-6 py-4 bg-green-600 hover:bg-green-700 text-white font-semibold rounded-full transition-all duration-200 transform hover:scale-110 shadow-lg hover:shadow-xl"
@@ -37,7 +37,7 @@ export default function Footer() {
 								/>
 							</div>
 							<p className="text-gray-300 text-sm leading-relaxed max-w-xs">
-								PrimeGo connects a global community of 50,000+ customers with exclusive, high-quality streaming services worldwide. We deliver fast, reliable, and crystal-clear streaming, backed by premium channels, cutting-edge technology, and 24/7 support. Join us and experience the future of television, seamless, secure, and truly world-class.
+								iptvprimego connects a global community of 50,000+ customers with exclusive, high-quality streaming services worldwide. We deliver fast, reliable, and crystal-clear streaming, backed by premium channels, cutting-edge technology, and 24/7 support. Join us and experience the future of television, seamless, secure, and truly world-class.
 								<span className="block mt-2 text-emerald-400 font-semibold">contact@primego.com</span>
 							</p>
 							<div className="flex items-center gap-3">
@@ -70,11 +70,11 @@ export default function Footer() {
 						<div className="space-y-4 text-right">
 							<h3 className="text-white font-semibold text-lg">Support us</h3>
 							<ul className="space-y-2">
-								<li><Link href="#" className="text-gray-300 hover:text-white transition-colors text-sm">Help Center</Link></li>
-								<li><Link href="#" className="text-gray-300 hover:text-white transition-colors text-sm">Installation Guide</Link></li>
-								<li><Link href="#" className="text-gray-300 hover:text-white transition-colors text-sm">Applications</Link></li>
-								<li><Link href="#" className="text-gray-300 hover:text-white transition-colors text-sm">Live Chat</Link></li>
-								<li><Link href="#" className="text-gray-300 hover:text-white transition-colors text-sm">Service Status</Link></li>
+								<li><Link href="/contact" className="text-gray-300 hover:text-white transition-colors text-sm">Help Center</Link></li>
+								<li><Link href="/blog/articles/tutorial" className="text-gray-300 hover:text-white transition-colors text-sm">Installation Guide</Link></li>
+								<li><Link href="/services" className="text-gray-300 hover:text-white transition-colors text-sm">Applications</Link></li>
+								<li><a href="https://wa.me/14178975406" target="_blank" rel="noopener noreferrer" className="text-gray-300 hover:text-white transition-colors text-sm">Live Chat</a></li>
+								<li><Link href="/contact" className="text-gray-300 hover:text-white transition-colors text-sm">Service Status</Link></li>
 							</ul>
 						</div>
 					</div>
@@ -86,13 +86,13 @@ export default function Footer() {
 						<div className="flex flex-col md:flex-row items-center justify-between gap-4">
 							{/* Copyright */}
 							<div className="text-gray-300 text-sm">
-								© 2024 PrimeGo. All rights reserved.
+								© 2026 iptvprimego. All rights reserved.
 							</div>
 
 							{/* Legal Links */}
 							<div className="flex items-center gap-6 text-gray-300 text-sm">
-								<Link href="#" className="hover:text-white transition-colors">Privacy Policy</Link>
-								<Link href="#" className="hover:text-white transition-colors">Terms of Use</Link>
+								<Link href="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link>
+								<Link href="/terms-of-use" className="hover:text-white transition-colors">Terms of Use</Link>
 							</div>
 
 							{/* Payment Methods */}
@@ -116,3 +116,4 @@ export default function Footer() {
 		</>
 	);
 }
+
