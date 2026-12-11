@@ -2,7 +2,29 @@ import Hero from "@/components/Hero";
 import ServicesSection from "@/sections/ServicesSection";
 import TestimonialsSection from "@/sections/TestimonialsSection";
 import FAQSection from "@/sections/FAQSection";
-import PricingPage from "./pricing/page";
+import PricingContent from "@/components/PricingContent";
+import type { Metadata } from "next";
+
+const homeTitle = "IPTV Streaming Plans for U.S. Viewers | iptvprimego";
+const homeDescription =
+  "Compare iptvprimego live TV plans, supported devices, and customer support. Channel availability and programming vary by region.";
+
+export const metadata: Metadata = {
+  title: homeTitle,
+  description: homeDescription,
+  alternates: { canonical: "/" },
+  openGraph: {
+    title: homeTitle,
+    description: homeDescription,
+    url: "/",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: homeTitle,
+    description: homeDescription,
+  },
+};
 
 export default function Home() {
   return (
@@ -12,9 +34,9 @@ export default function Home() {
       </div>
       <ServicesSection />
       <section id="pricing">
-        <PricingPage />
+        <PricingContent asSection />
       </section>
-      <TestimonialsSection />
+      <TestimonialsSection asSection />
       <FAQSection />
 
       {/* CTA Section - Buy Subscription Now */}

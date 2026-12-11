@@ -1,7 +1,10 @@
 import { Tv, Smartphone, Globe, Shield, Zap, Headphones } from "lucide-react";
 
 export const metadata = {
-	title: "Our Services | iptvprimego",
+	title: "Streaming Service Features | iptvprimego",
+	description:
+		"Explore iptvprimego streaming features, supported devices, and customer support. Channel availability varies by region.",
+	alternates: { canonical: "/services" },
 };
 
 type Service = {

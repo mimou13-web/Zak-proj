@@ -19,9 +19,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://iptvprimego.com'),
-  title: "iptvprimego - Premium 4K Web Player",
-  description: "Experience the best 4K Web Player access on all your devices. Stream premium content in ultra-high definition with our advanced web player technology.",
-  keywords: ["IPTV", "4K streaming", "web player", "premium content", "streaming service"],
+  title: "Live TV Streaming Plans and Device Support | iptvprimego",
+  description: "Compare iptvprimego live TV plans, supported devices, setup information, and customer support. Channel availability varies by region.",
   authors: [{ name: "iptvprimego" }],
   creator: "iptvprimego",
   publisher: "iptvprimego",
@@ -51,8 +50,8 @@ export const metadata: Metadata = {
   },
   manifest: "/manifest.json",
   openGraph: {
-    title: "iptvprimego - Premium 4K Web Player",
-    description: "Experience the best 4K Web Player access on all your devices. Stream premium content in ultra-high definition.",
+    title: "Live TV Streaming Plans and Device Support | iptvprimego",
+    description: "Compare iptvprimego live TV plans, supported devices, setup information, and customer support. Channel availability varies by region.",
     url: "https://iptvprimego.com",
     siteName: "iptvprimego",
     images: [
@@ -68,8 +67,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "iptvprimego - Premium 4K Web Player",
-    description: "Experience the best 4K Web Player access on all your devices. Stream premium content in ultra-high definition.",
+    title: "Live TV Streaming Plans and Device Support | iptvprimego",
+    description: "Compare iptvprimego live TV plans, supported devices, setup information, and customer support. Channel availability varies by region.",
     images: ["/logo.png"],
     creator: "@iptvprimego",
   },

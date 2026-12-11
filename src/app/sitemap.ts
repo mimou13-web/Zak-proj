@@ -29,7 +29,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [...routes, ...articleRoutes].map((route) => ({
     url: `${baseUrl}${route}`,
-    lastModified: new Date("2026-12-02"),
     changeFrequency: route === "" || route === "/blog" ? "weekly" : "monthly",
     priority: route === "" ? 1 : route.startsWith("/blog") ? 0.7 : 0.8,
   }));

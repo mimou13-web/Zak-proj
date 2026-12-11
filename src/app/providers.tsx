@@ -43,7 +43,7 @@ function PageTransitionInner({ children }: PageTransitionProviderProps) {
 
 export default function PageTransitionProvider({ children }: PageTransitionProviderProps) {
   return (
-    <Suspense fallback={<div>Loading...</div>}>
+    <Suspense fallback={children}>
       <PageTransitionInner>{children}</PageTransitionInner>
     </Suspense>
   );

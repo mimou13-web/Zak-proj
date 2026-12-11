@@ -11,9 +11,10 @@ const reviewImages = [
 	'/reviews/WhatsApp Image 2025-08-27 at 12.01.00_09d3e348.jpg',
 ];
 
-export default function TestimonialsSection() {
+export default function TestimonialsSection({ asSection = false }: { asSection?: boolean }) {
 	const [index, setIndex] = useState(0);
 	const [isAutoPlaying, setIsAutoPlaying] = useState(true);
+	const Heading = asSection ? "h2" : "h1";
 
 	const next = () => setIndex((i) => (i + 1) % reviewImages.length);
 	const prev = () => setIndex((i) => (i - 1 + reviewImages.length) % reviewImages.length);
@@ -43,7 +44,7 @@ export default function TestimonialsSection() {
 
 	return (
 		<section id="testimonials" className="mx-auto max-w-4xl px-4 sm:px-6 py-16">
-			<h1 className="text-3xl md:text-4xl font-bold text-white text-center"><span>Customer </span><span className="bg-clip-text text-transparent bg-gradient-to-r from-emerald-400 to-cyan-400">Reviews</span></h1>
+		<Heading className="text-3xl md:text-4xl font-bold text-white text-center"><span>Customer </span><span className="bg-clip-text text-transparent bg-gradient-to-r from-emerald-400 to-cyan-400">Reviews</span></Heading>
 			<p className="mt-3 text-center text-white/70 max-w-2xl mx-auto">
 				Browse feedback shared with iptvprimego. Individual experiences may vary.
 			</p>

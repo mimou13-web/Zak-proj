@@ -19,7 +19,7 @@ export default function Hero() {
 					transition={{ duration: 0.6 }}
 					className="text-center text-4xl md:text-6xl font-extrabold tracking-tight text-white"
 				>
-					<span>BEST PREMIUM DIGITAL STREAMING SERVICE OF THE YEAR</span>
+					<span>Live TV Streaming Plans for U.S. Viewers</span>
 				</motion.h1>
 				<motion.p
 					initial={{ opacity: 0, y: 20 }}
@@ -27,7 +27,7 @@ export default function Hero() {
 					transition={{ duration: 0.6, delay: 0.05 }}
 					className="mt-2 text-center text-4xl md:text-6xl font-extrabold tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-[#00E58F] to-[#00C2FF]"
 				>
-					<span>ACCESS</span>
+					<span>On Your Devices</span>
 				</motion.p>
 
 
@@ -38,7 +38,7 @@ export default function Hero() {
 					transition={{ duration: 0.6, delay: 0.12 }}
 					className="mt-5 text-center text-base md:text-lg text-white/80 max-w-3xl mx-auto"
 				>
-					Welcome to the #1 Global Web Player! Watch over 25,000 live channels, including sports, movies, news, and international content, all in HD and 4K. Our premium access works worldwide, on all devices: Smart TV, Firestick, iOS, Android, and more.
+					Explore live channels, sports, movies, news, and international programming on supported devices. Channel availability depends on your region and plan.
 				</motion.p>
 				<motion.div
 					initial={{ opacity: 0, y: 20 }}
