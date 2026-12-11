@@ -123,6 +123,20 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
     },
     mainEntityOfPage: `https://iptvprimego.com/blog/${article.slug}`,
   };
+  const relatedArticles = override?.category
+    ? articles
+        .filter(
+          (candidate) =>
+            candidate.slug !== article.slug &&
+            authoredBlogOverrides[candidate.slug]?.category === override.category
+        )
+        .sort((a, b) => b.date.localeCompare(a.date))
+        .slice(0, 3)
+        .map((candidate) => ({
+          ...candidate,
+          ...authoredBlogOverrides[candidate.slug],
+        }))
+    : [];
 
   return (
     <div className="mx-auto max-w-7xl px-4 sm:px-6 py-12 lg:py-16">
@@ -182,6 +196,30 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
           </aside>
         ) : null}
       </div>
+      {relatedArticles.length > 0 ? (
+        <section className="mt-14 border-t border-white/10 pt-10" aria-labelledby="related-guides">
+          <h2 id="related-guides" className="text-2xl font-bold text-white">
+            More {override.category.toLowerCase()} guides
+          </h2>
+          <div className="mt-6 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+            {relatedArticles.map((related) => (
+              <Link
+                key={related.slug}
+                href={`/blog/${related.slug}`}
+                className="rounded-2xl border border-white/10 bg-white/[0.04] p-5 transition hover:border-emerald-400/30 hover:bg-white/[0.07]"
+              >
+                <h3 className="font-semibold leading-snug text-white">{related.title}</h3>
+                <p className="mt-3 line-clamp-3 text-sm leading-6 text-white/60">
+                  {related.excerpt}
+                </p>
+                <span className="mt-4 inline-block text-sm font-semibold text-emerald-400">
+                  Read guide
+                </span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      ) : null}
     </div>
   );
 }
