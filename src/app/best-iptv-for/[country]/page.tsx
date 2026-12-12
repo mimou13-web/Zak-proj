@@ -141,7 +141,17 @@ export default async function CountryLandingPage({
 		.sort((a, b) => b.channels.length - a.channels.length)
 		.slice(0, 6);
 	const sampleChannels = region.categories
-		.flatMap((category) => category.channels.slice(0, 2))
+		.flatMap((category) =>
+			category.channels
+				.filter(
+					(channel) =>
+						channel.length <= 50 &&
+						!channel.includes("#") &&
+						!channel.includes("|") &&
+						!channel.includes("NO EVENT")
+				)
+				.slice(0, 2)
+		)
 		.slice(0, 12);
 	const otherMarkets = MARKETS.filter((item) => item.slug !== market.slug).slice(0, 6);
 
