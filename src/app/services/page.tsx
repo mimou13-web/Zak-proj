@@ -1,4 +1,5 @@
 import { Tv, Smartphone, Globe, Shield, Zap, Headphones } from "lucide-react";
+import Link from "next/link";
 
 export const metadata = {
 	title: "Streaming Service Features | iptvprimego",
@@ -31,6 +32,11 @@ export default function ServicesPage() {
 			</h1>
 			<p className="mt-3 text-center text-white/70 max-w-2xl mx-auto">
 				Discover why iptvprimego is the number 1 choice for your streaming needs
+			</p>
+			<p className="mt-4 text-center">
+				<Link href="/availability" className="text-emerald-300 underline underline-offset-4 hover:text-emerald-200">
+					Check current country availability
+				</Link>
 			</p>
 			<div className="mt-10 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
 				{services.map((s) => {

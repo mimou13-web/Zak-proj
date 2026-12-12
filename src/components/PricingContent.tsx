@@ -195,6 +195,16 @@ export default function PricingContent({ asSection = false }: { asSection?: bool
 					</span>
 					.
 				</p>
+				<p className="mt-4 text-sm text-white/70">
+					Need to check your location first?{" "}
+					<Link
+						href="/availability"
+						className="font-medium text-emerald-300 underline underline-offset-4 hover:text-emerald-200"
+					>
+						View supported countries
+					</Link>
+					.
+				</p>
 			</div>
 
 			{/* Plans Standard */}

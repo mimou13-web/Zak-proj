@@ -5,6 +5,14 @@ const nextConfig: NextConfig = {
     formats: ["image/avif", "image/webp"],
     minimumCacheTTL: 60,
   },
+  async rewrites() {
+    return [
+      {
+        source: "/best-iptv-for-:country",
+        destination: "/best-iptv-for/:country",
+      },
+    ];
+  },
   async redirects() {
     return [
       {

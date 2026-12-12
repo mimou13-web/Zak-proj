@@ -5,7 +5,7 @@ import FAQSection from "@/sections/FAQSection";
 import PricingContent from "@/components/PricingContent";
 import type { Metadata } from "next";
 
-const homeTitle = "IPTV Streaming Plans for U.S. Viewers | iptvprimego";
+const homeTitle = "IPTV Streaming Plans and Device Support | iptvprimego";
 const homeDescription =
   "Compare iptvprimego live TV plans, supported devices, and customer support. Channel availability and programming vary by region.";
 

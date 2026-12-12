@@ -19,7 +19,7 @@ export default function Hero() {
 					transition={{ duration: 0.6 }}
 					className="text-center text-4xl md:text-6xl font-extrabold tracking-tight text-white"
 				>
-					<span>Live TV Streaming Plans for U.S. Viewers</span>
+					<span>IPTV Streaming Plans for Your Devices</span>
 				</motion.h1>
 				<motion.p
 					initial={{ opacity: 0, y: 20 }}
